@@ -1,4 +1,4 @@
-![](https://openclipart.org/image/800px/svg_to_png/213926/python3.png&disposition=attachment)
+![](https://openclipart.org/image/400px/svg_to_png/213926/python3.png&disposition=attachment)
 
 Welcome to the PythonScripts wiki!
 I upload some python programs which we will make in Script programming course
