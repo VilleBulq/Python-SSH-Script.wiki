@@ -1,12 +1,9 @@
+## Python SSH
+Just small SSH connection script to help a lazy person.
+Usage:
 
-
-# Welcome to the PythonScripts wiki!
-### I upload some python programs which we will make in Script programming course
-
-![](https://openclipart.org/image/200px/svg_to_png/213926/python3.png&disposition=attachment)
-
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+`import ssh_main
+ssh_main.config("tieto.log")
+s = ssh_main.SSH("192.168.0.100","pi","raspberry")
+s.connect()
+s.ex_command("ls")`
